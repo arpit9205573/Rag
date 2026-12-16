@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+langchain-cohere
+pymupdf
+python-dotenv
+qdrant_client
