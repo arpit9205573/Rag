@@ -5,3 +5,7 @@
 .venv/
 __pycache__/
 *.pyc
+node_modules/
+dist/
+storage/
+.pytest_cache/

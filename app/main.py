@@ -15,7 +15,7 @@ BASE_DIR = Path("output").resolve()
 @app.get("/")
 def home():
     return {
-        "message": "Hello from Linux Docker Container!"
+        "message": "Hello from the document processing API!"
     }
 
 @app.get("/health")
